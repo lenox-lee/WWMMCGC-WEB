@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | WWMMCGC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home-body">
+  <header class="home-header">
+    <h1>🏆 WWMMCGC</h1>
+    <nav class="home-nav">
+      <a href="home.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <a href="events.html">Events</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="profile-preview">
+      <h2>🧠 Player Profile</h2>
+
+      <form id="profileForm" class="profile-form">
+        <!-- === Avatar Upload Section === -->
+        <div class="avatar-section">
+          <img id="avatarPreview" src="default-avatar.png" alt="Avatar Preview" class="profile-avatar" />
+          <label for="avatarPic" class="btn">Upload Avatar</label>
+          <input type="file" id="avatarPic" accept="image/*" hidden />
+        </div>
+
+        <!-- === Input Fields === -->
+        <div class="form-group">
+          <label for="profileName">Full Name</label>
+          <input type="text" id="profileName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="profileAge">Age</label>
+          <input type="number" id="profileAge" placeholder="Enter your age" required />
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country</label>
+          <select id="country" required></select>
+        </div>
+
+        <div class="phone-group">
+          <input type="text" id="phoneCode" placeholder="+234" readonly />
+          <input type="text" id="phoneNumber" placeholder="Phone number" required />
+        </div>
+
+        <div class="form-group">
+          <label for="avatarName">Avatar Name</label>
+          <input type="text" id="avatarName" placeholder="In-game name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="rank">Rank</label>
+          <select id="rank" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="clanName">Clan</label>
+          <select id="clanName" required></select>
+        </div>
+
+        <button type="submit" class="btn save-btn">💾 Save Profile</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="home-footer">
+    <p>&copy; 2025 WWMMCGC | Powered by Lenox</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

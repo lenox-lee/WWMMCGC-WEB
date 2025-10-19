@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Forum | WWMMCGC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="forum-body">
+  <header class="forum-header">
+    <h1>💬 WWMMCGC Forum</h1>
+    <nav>
+      <a href="home.html">🏠 Home</a>
+      <a href="profile.html">👤 Profile</a>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <main class="forum-main">
+    <section class="new-topic">
+      <h2>Create a New Topic</h2>
+      <form id="topicForm">
+        <input type="text" id="topicTitle" placeholder="Enter topic title..." required />
+        <textarea id="topicContent" rows="4" placeholder="Write something..." required></textarea>
+        <button type="submit" class="btn">Post Topic</button>
+      </form>
+    </section>
+
+    <section class="topic-list">
+      <h2>Recent Discussions</h2>
+      <ul id="topicsContainer"></ul>
+    </section>
+  </main>
+
+  <footer class="forum-footer">
+    <p>© 2025 WWMMCGC Community Forum</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
